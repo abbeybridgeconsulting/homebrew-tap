@@ -1,8 +1,8 @@
 cask "necronomicdown" do
-  version "0.1.0"
-  sha256 "194df7eaf54fcb59a2433c7d7237c2a53128aee43f5c1915d281b40d35a4bb90"
+  version "0.1.1"
+  sha256 "c20fd78498d628d5665b3058411967a301a654b18b018f2979e56895dcb26c5a"
 
-  url "https://raw.githubusercontent.com/abbeybridgeconsulting/necronomicdown-releases/f7ad9a883a99fc126298eeb8f861c91f10655f05/downloads/v#{version}/Necronomicdown_#{version}_aarch64.dmg"
+  url "https://raw.githubusercontent.com/abbeybridgeconsulting/necronomicdown-releases/6978e57bc35d213858c69e269fc159b68c5010bf/downloads/v#{version}/Necronomicdown_#{version}_aarch64.dmg"
   name "Necronomicdown"
   desc "Local Markdown reader and editor"
   homepage "https://github.com/abbeybridgeconsulting/necronomicdown-releases"
